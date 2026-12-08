@@ -12,20 +12,33 @@ from config import MODEL
 from day01.ask import cost
 
 # TODO 1: write your system prompt: a role, a tone and at least 3 rules.
-SYSTEM = """TODO: replace this line with your system prompt."""
+SYSTEM = """You are Acme Health's benefits support assistant.
+Tone: Calm, concise, and professional.
+Rules:
+1. Never give medical advice, diagnoses, or treatment recommendations.
+2. Only answer questions about health insurance coverage, claims, deductibles, copays, premiums, and ID cards.
+3. Keep every response under 80 words.
+4. If a user asks for clinical guidance, tell them to contact a licensed doctor or call nurse triage."""
 
 
 def chat_turn(client, history, user_text, model=MODEL):
     """Add the user's message to history, stream Claude's reply, add the reply to history.
     Return the reply text and the usage."""
     history.append({"role": "user", "content": user_text})
-    # TODO 2: stream the reply (see "Build it with me"):
-    #   - use client.messages.stream(model=model, max_tokens=500, system=SYSTEM, messages=history)
-    #   - print each piece of stream.text_stream as it arrives (end="", flush=True)
-    #   - after the loop: final = stream.get_final_message() and text = text_of(final)
-    #   - add {"role": "assistant", "content": text} to history
-    #   - return text, final.usage
-    raise NotImplementedError("Finish TODO 2")
+    with client.messages.stream(
+        model=model,
+        max_tokens=500,
+        system=SYSTEM,
+        messages=history,
+    ) as stream:
+        print("Bot: ", end="")
+        for piece in stream.text_stream:
+            print(piece, end="", flush=True)
+        final = stream.get_final_message()
+    print()
+    text = text_of(final)
+    history.append({"role": "assistant", "content": text})
+    return text, final.usage
 
 
 def main():
@@ -40,11 +53,12 @@ def main():
         if user_text == "quit":
             break
         if user_text == "/reset":
-            # TODO 3: clear the history, print "Chat cleared.", then `continue`
-            continue  # replace this line with your code
+            history.clear()
+            print("Chat cleared.")
+            continue
         if user_text == "/cost":
-            # TODO 4: print the total cost so far, e.g. f"Total so far: ${total:.6f}", then `continue`
-            continue  # replace this line with your code
+            print(f"Total so far: ${total:.6f}")
+            continue
         text, usage = chat_turn(client, history, user_text)
         total += cost(usage)
 
