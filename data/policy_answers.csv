@@ -1,0 +1,9 @@
+question,must_contain,source
+How many days do I have to appeal a denied claim?,60,appeals.txt
+Can I get a replacement ID card online?,portal,id_cards.txt
+What is the late fee for premiums?,15,billing.txt
+What should I do if my card is rejected at the pharmacy?,1-800-555-0123,pharmacy.txt
+How long does a standard prior authorization decision take?,5 business days,prior_auth.txt
+How many physiotherapy visits are covered each year?,30,coverage.txt
+Does Acme cover dental implants?,DONT_KNOW,
+What is the weather in Charlotte today?,DONT_KNOW,

@@ -1,0 +1,30 @@
+{
+  "CLM-1001": {
+    "member_id": "M-201",
+    "status": "In review",
+    "amount_usd": 240.0,
+    "last_update": "2026-11-20",
+    "note": "Waiting for itemised bill from provider"
+  },
+  "CLM-1002": {
+    "member_id": "M-202",
+    "status": "Denied",
+    "amount_usd": 1250.0,
+    "last_update": "2026-11-12",
+    "note": "Prior authorization missing"
+  },
+  "CLM-1003": {
+    "member_id": "M-203",
+    "status": "Paid",
+    "amount_usd": 95.5,
+    "last_update": "2026-11-05",
+    "note": "Paid to provider"
+  },
+  "CLM-1004": {
+    "member_id": "M-204",
+    "status": "Pending prior authorization",
+    "amount_usd": 8400.0,
+    "last_update": "2026-11-25",
+    "note": "Urgent request received"
+  }
+}

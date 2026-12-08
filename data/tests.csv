@@ -1,0 +1,11 @@
+kind,question,expected
+policy,How many days do I have to appeal a denied claim?,60
+policy,What is the late fee if I pay my premium late?,15
+policy,How long do replacement ID cards take to arrive?,10
+policy,Is acupuncture covered?,not
+policy,Does Acme offer car insurance?,don't know
+ticket,I was charged twice for my premium.,BILLING
+ticket,My ID card has the wrong date of birth.,ID_CARD
+ticket,Claim CLM-1003 shows paid but the clinic got nothing.,CLAIMS
+ticket,Do I need approval before my CT scan?,BENEFITS
+ticket,Can you book me a taxi?,OTHER

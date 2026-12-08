@@ -1,0 +1,8 @@
+ACME HEALTH POLICY: COVERED SERVICES SUMMARY
+Policy ID: POL-COV-01
+
+1. Doctor visits. Primary care visits have a $25 copay. Specialist visits have a $50 copay and do not need a referral.
+2. Therapy. Physiotherapy is covered for up to 30 visits a year with a $35 copay per visit.
+3. Not covered. Acupuncture, cosmetic surgery and pet care are not covered.
+4. Second opinions. A second opinion from an in-network specialist is covered at the normal specialist copay.
+5. Preventive care. Annual check-ups and standard vaccines are covered at no cost.

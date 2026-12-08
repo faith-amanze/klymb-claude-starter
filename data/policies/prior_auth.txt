@@ -1,0 +1,8 @@
+ACME HEALTH POLICY: PRIOR AUTHORIZATION
+Policy ID: POL-PA-01
+
+1. What it is. Prior authorization means Acme must approve certain services before the member receives them.
+2. Services that need it. MRI and CT scans, planned surgeries, planned hospital stays, and some specialty drugs.
+3. Who requests it. The member's doctor sends the request to Acme. Members do not need to fill in a form.
+4. Decision time. Standard requests are decided within 5 business days. Urgent requests are decided within 72 hours.
+5. If it is missing. If a service that needs prior authorization is received without it, the claim may be denied. The member can appeal under the Claim Appeals policy.

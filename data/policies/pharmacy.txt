@@ -1,0 +1,8 @@
+ACME HEALTH POLICY: PHARMACY BENEFITS
+Policy ID: POL-PHA-01
+
+1. Network pharmacies. Prescriptions must be filled at an Acme network pharmacy to be covered. Most major chains are in network.
+2. Copays. Generic drugs cost $10 and preferred brand drugs cost $40 for a 30-day supply.
+3. Mail order. Members can get a 90-day supply by mail for two times the 30-day copay.
+4. Card rejected at the pharmacy. Ask the pharmacy to call the Acme pharmacy help line at 1-800-555-0123, available 24 hours a day. Members can also show their digital ID card from the app.
+5. Specialty drugs. Some specialty drugs need prior authorization before the first fill.

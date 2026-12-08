@@ -1,0 +1,21 @@
+ticket,label
+Why was my bill $40 higher this month?,BILLING
+My new card has my name spelled wrong.,ID_CARD
+I was charged twice for my October premium.,BILLING
+Claim CLM-1001 has been pending for three weeks. What's going on?,CLAIMS
+Do I need approval before my MRI next week?,BENEFITS
+Is physiotherapy covered under my plan?,BENEFITS
+I lost my insurance card at the airport.,ID_CARD
+My claim for the ER visit was denied. How do I appeal?,CLAIMS
+Do you sell pet insurance?,OTHER
+Can I change my premium payment date to the 15th?,BILLING
+Does my plan need pre-approval for knee surgery?,BENEFITS
+What is my copay for seeing a specialist?,BENEFITS
+I submitted a claim for my glasses. Did you receive it?,CLAIMS
+My son's name is missing from the new ID cards.,ID_CARD
+Your website won't let me log in.,OTHER
+Why did I get a late fee when I paid on time?,BILLING
+Does the plan cover a second opinion from a cardiologist?,BENEFITS
+I need prior authorization for my CT scan. How long does it take?,BENEFITS
+The doctor's office says my claim was paid at the wrong amount.,CLAIMS
+Can I get a digital copy of my ID card on my phone?,ID_CARD

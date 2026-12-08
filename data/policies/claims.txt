@@ -1,0 +1,8 @@
+ACME HEALTH POLICY: CLAIMS PROCESSING
+Policy ID: POL-CLM-01
+
+1. Who submits claims. In-network doctors and hospitals submit claims for the member. Members only submit claims themselves for out-of-network care.
+2. Member-submitted claims. Use the claim form in the member portal and attach an itemised receipt. Claims must be submitted within 12 months of the date of service.
+3. Processing time. Most claims are processed within 15 business days. Claims that need extra information can take up to 30 business days.
+4. Claim status. Members can check claim status in the portal or by asking member services with the claim ID, which starts with CLM.
+5. Payments. Payments for in-network care go directly to the provider. Payments for member-submitted claims go to the member's bank account on file.

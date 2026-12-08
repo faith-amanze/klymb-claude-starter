@@ -1,0 +1,11 @@
+file,claim_id,urgent
+01.txt,CLM-1001,no
+02.txt,,no
+03.txt,,no
+04.txt,,yes
+05.txt,CLM-1002,no
+06.txt,CLM-1003,no
+07.txt,,no
+08.txt,CLM-1004,yes
+09.txt,,no
+10.txt,,no
