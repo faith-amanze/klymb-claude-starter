@@ -18,10 +18,18 @@ CATEGORIES = ["CLAIMS", "BENEFITS", "BILLING", "ID_CARD", "OTHER"]
 def classify(ticket, prompt_file="prompts/classify_best.txt", model=MODEL, client=None):
     """Return the category Claude picks for one ticket, and the usage."""
     client = client or get_client()
-    template = (ROOT / prompt_file).read_text()
+    template = (ROOT / prompt_file).read_text(encoding="utf-8")
     # TODO 1: put the ticket into the template with template.format(ticket=ticket),
     #             send it to Claude (max_tokens=1000), and set `answer` to text_of(reply)
-    raise NotImplementedError("Finish TODO 1")
+    prompt = template.format(ticket=ticket)
+    reply = client.messages.create(
+        model=model,
+        max_tokens=1000,
+        messages=[
+            {"role": "user", "content": prompt},
+        ],
+    )
+    answer = text_of(reply)
     label = answer.strip().upper()
     # Keep only a valid category, in case Claude added extra words.
     for c in CATEGORIES:
