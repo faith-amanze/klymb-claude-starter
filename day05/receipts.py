@@ -26,11 +26,19 @@ def read_receipt(path, model=MODEL, client=None):
     """Return a Receipt for one image file, and the usage."""
     client = client or get_client()
     image = base64.b64encode(Path(path).read_bytes()).decode()
-    # TODO 1: call client.messages.parse(...) with a content LIST of two parts:
-    #     {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": image}}
-    #     {"type": "text", "text": "Read this receipt. Use null for anything you can't read."}
-    #     and output_format=Receipt. Return reply.parsed_output, reply.usage
-    raise NotImplementedError("Finish TODO 1")
+    reply = client.messages.parse(
+        model=model,
+        max_tokens=1000,
+        messages=[{
+            "role": "user",
+            "content": [
+                {"type": "image", "source": {"type": "base64", "media_type": "image/jpeg", "data": image}},
+                {"type": "text", "text": "Read this receipt. Use null for anything you can't read."},
+            ],
+        }],
+        output_format=Receipt,
+    )
+    return reply.parsed_output, reply.usage
 
 
 def main():
