@@ -19,7 +19,7 @@ SYSTEM = ("You are Acme Health's helpdesk assistant. Use the tools to look up cl
           "Keep answers short and friendly.")
 
 
-# ---------- Your normal Python functions (already written for you) ----------
+# ----------  Python functions ----------
 
 def get_claim_status(claim_id):
     """Look up one claim in the claims 'system' (a JSON file)."""
@@ -59,9 +59,28 @@ TOOLS = [
             "required": ["claim_id"],
         },
     },
-    # TODO 1: add a second tool description for create_ticket.
-    #     It needs three text inputs: member_id (like M-204), category, and summary. All are required.
-    #     In the description, say when to use it: "when the member asks to raise or open a ticket".
+    {
+        "name": "create_ticket",
+        "description": "Open a support ticket when the member asks to raise or open a ticket.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "member_id": {
+                    "type": "string",
+                    "description": "The member's ID, such as M-204.",
+                },
+                "category": {
+                    "type": "string",
+                    "description": "The ticket category, such as billing, claims, or account.",
+                },
+                "summary": {
+                    "type": "string",
+                    "description": "A short summary of the member's issue.",
+                },
+            },
+            "required": ["member_id", "category", "summary"],
+        },
+    },
 ]
 
 
@@ -70,9 +89,9 @@ def run_tool(name, tool_input, approve):
     if name == "get_claim_status":
         return get_claim_status(**tool_input)
     if name == "create_ticket":
-        # TODO 2: only create the ticket if approve(tool_input) returns True.
-        #     Otherwise return {"result": "The member did not approve. No ticket was created."}
-        raise NotImplementedError("Finish TODO 2")
+        if approve(tool_input):
+            return create_ticket(**tool_input)
+        return {"result": "The member did not approve. No ticket was created."}
     return {"error": f"Unknown tool {name}"}
 
 
