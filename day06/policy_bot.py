@@ -30,11 +30,10 @@ DOCS = load_docs()
 def answer_from_policies(question, model=MODEL, client=None, use_cache=True):
     """Answer one question from the policies. Return the answer text and the usage."""
     client = client or get_client()
-    # TODO 1: build `system` as a LIST of two text blocks:
-    #     1) {"type": "text", "text": RULES}
-    #     2) {"type": "text", "text": DOCS, "cache_control": {"type": "ephemeral"}}
-    #     (if use_cache is False, leave out the cache_control part)
-    system = RULES + "\n\n" + DOCS  # works, but no caching yet: replace with the two-block list
+    docs_block = {"type": "text", "text": DOCS}
+    if use_cache:
+        docs_block["cache_control"] = {"type": "ephemeral"}
+    system = [{"type": "text", "text": RULES}, docs_block]
     reply = client.messages.create(
         model=model,
         max_tokens=500,
