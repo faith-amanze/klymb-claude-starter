@@ -31,9 +31,8 @@ def run_tests(model=MODEL, data_file="data/tests.csv"):
     start = time.time()
     for row in rows:
         answer, usage = ask_bot(row["kind"], row["question"], model, client)
-        # TODO 1: add this call's cost to `cost` using full_cost(usage, model),
-        #             and set ok = same_text(answer, row["expected"])
-        ok = False  # replace this line
+        cost += full_cost(usage, model)
+        ok = same_text(answer, row["expected"])
         passed += ok
         print("PASS" if ok else "FAIL", row["question"][:60])
     seconds = time.time() - start

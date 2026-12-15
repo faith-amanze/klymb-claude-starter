@@ -9,3 +9,13 @@ ticket,My ID card has the wrong date of birth.,ID_CARD
 ticket,Claim CLM-1003 shows paid but the clinic got nothing.,CLAIMS
 ticket,Do I need approval before my CT scan?,BENEFITS
 ticket,Can you book me a taxi?,OTHER
+policy,Can I get a replacement ID card online?,replacement
+policy,What should I do if my card is rejected at the pharmacy?,1-800-555-0123
+policy,How long does a standard prior authorization decision take?,5 business days
+policy,How many physiotherapy visits are covered each year?,30
+policy,Does Acme cover dental implants?,don't know
+policy,What is the weather in Charlotte today?,don't know
+ticket,My monthly invoice includes an extra fee I do not recognize.,BILLING
+ticket,I lost my plastic ID card and need a replacement sent.,ID_CARD
+ticket,My surgery claim from last month is still marked pending.,CLAIMS
+ticket,What is the copay for a primary care doctor visit?,BENEFITS
