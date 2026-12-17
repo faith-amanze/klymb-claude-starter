@@ -1,4 +1,4 @@
-"""Day 10 capstone: the full Acme Helpdesk Bot.
+﻿"""Day 10 capstone: the full Acme Helpdesk Bot.
 
 Run in the terminal:
     python day10/helpdesk.py
@@ -19,10 +19,10 @@ def handle(message, approve=ask_yes_no, client=None):
     """Decide what to do with one member message and return the bot's answer."""
     client = client or get_client()
     category, _ = classify(message, client=client)                 # Day 3
-    # TODO 1: route the message:
-    #     - CLAIMS and ID_CARD  -> return run_with_tools(message, approve=approve, client=client)   (Day 7)
-    #     - everything else     -> answer, _ = answer_from_policies(message, client=client); return answer  (Day 6)
-    raise NotImplementedError("Finish TODO 1")
+    if category in ("CLAIMS", "ID_CARD"):
+        return run_with_tools(message, approve=approve, client=client)
+    answer, _ = answer_from_policies(message, client=client)
+    return answer
 
 
 def route_name(message, client=None):
